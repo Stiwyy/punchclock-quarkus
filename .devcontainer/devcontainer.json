@@ -9,8 +9,10 @@
   ],
   "shutdownAction": "stopCompose",
   "forwardPorts": [
-    8080
+    8080,
+    5005
   ],
   "postCreateCommand": "mvn -q -DskipTests clean install",
+  "postStartCommand": "nohup mvn quarkus:dev >/tmp/quarkus.log 2>&1 &",
   "remoteUser": "root"
 }

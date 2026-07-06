@@ -1,6 +1,6 @@
 services:
   quarkus:
-    image: maven:3.9-eclipse-temurin-25
+    image: maven:3.9-eclipse-temurin-17
     working_dir: /workspace
     command: sleep infinity
     volumes:
