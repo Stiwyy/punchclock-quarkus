@@ -24,4 +24,31 @@ public class EntryService {
         var query = entityManager.createQuery("FROM Entry", Entry.class);
         return query.getResultList();
     }
+
+    @Transactional
+    public boolean deleteEntry(Long id) {
+        Entry entry = entityManager.find(Entry.class, id);
+
+        if (entry == null) {
+            return false;
+        }
+        System.out.println(entry);
+        System.out.println(id);
+        entityManager.remove(entry);
+        return true;
+    }
+
+    @Transactional
+    public Entry updateEntry(Entry entry) {
+        Entry existing = entityManager.find(Entry.class, entry.getId());
+
+        if (existing == null) {
+            return null;
+        }
+
+        existing.setCheckIn(entry.getCheckIn());
+        existing.setCheckOut(entry.getCheckOut());
+
+        return entityManager.merge(existing);
+    }
 }
