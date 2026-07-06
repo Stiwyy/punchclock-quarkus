@@ -1,0 +1,108 @@
+<mxfile host="app.diagrams.net" modified="2026-07-06T00:00:00.000Z" agent="ChatGPT" version="24.7.8">
+  <diagram name="Modul 223 Mindmap">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1"
+      arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900"
+      math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Zentrum -->
+        <mxCell id="2" value="Modul 223&#10;Application Engineering"
+          style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;"
+          vertex="1" parent="1">
+          <mxGeometry x="650" y="350" width="220" height="90" as="geometry"/>
+        </mxCell>
+
+        <!-- Kompetenz -->
+        <mxCell id="3" value="Kompetenz&#10;Multi-User-Applikation objektorientiert entwerfen,&#10;Datenbank anpassen,&#10;implementieren, testen und dokumentieren"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;"
+          vertex="1" parent="1">
+          <mxGeometry x="950" y="60" width="340" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="4" edge="1" parent="1" source="2" target="3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Objekt -->
+        <mxCell id="5" value="Objekt&#10;Multi-User-Applikation&#10;mit transaktionsfähiger Datenbank"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;"
+          vertex="1" parent="1">
+          <mxGeometry x="980" y="520" width="300" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="6" edge="1" parent="1" source="2" target="5">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Handlungsziel 1 -->
+        <mxCell id="10" value="1. Datenbank beurteilen&#10;• Multi-User-Fähigkeit prüfen&#10;• Anforderungen analysieren&#10;• Anpassungen dokumentieren"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;"
+          vertex="1" parent="1">
+          <mxGeometry x="180" y="20" width="330" height="110" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="11" edge="1" parent="1" source="2" target="10">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Handlungsziel 2 -->
+        <mxCell id="12" value="2. Applikation entwerfen&#10;• Objektorientiertes Design&#10;• Transaktionen planen&#10;• Multi-User sicherstellen"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;"
+          vertex="1" parent="1">
+          <mxGeometry x="120" y="180" width="340" height="110" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="13" edge="1" parent="1" source="2" target="12">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Handlungsziel 3 -->
+        <mxCell id="14" value="3. Implementierung&#10;• User Interface&#10;• Datenbankanpassungen&#10;• Transaktionen implementieren"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;"
+          vertex="1" parent="1">
+          <mxGeometry x="90" y="360" width="350" height="110" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="15" edge="1" parent="1" source="2" target="14">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Handlungsziel 4 -->
+        <mxCell id="16" value="4. Testen&#10;• Testspezifikation&#10;• Funktionale Tests&#10;• Nicht-funktionale Tests&#10;• Testprotokolle"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;"
+          vertex="1" parent="1">
+          <mxGeometry x="140" y="550" width="340" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="17" edge="1" parent="1" source="2" target="16">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Handlungsziel 5 -->
+        <mxCell id="18" value="5. Dokumentation&#10;• Transaktionen dokumentieren&#10;• Wartbarkeit&#10;• Nachvollziehbarkeit"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;"
+          vertex="1" parent="1">
+          <mxGeometry x="220" y="730" width="320" height="110" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="19" edge="1" parent="1" source="2" target="18">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Technologien -->
+        <mxCell id="20" value="Wichtige Themen&#10;• OOP&#10;• SQL&#10;• Transaktionen&#10;• Concurrency&#10;• CRUD&#10;• UI&#10;• Testing&#10;• Dokumentation"
+          style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;"
+          vertex="1" parent="1">
+          <mxGeometry x="980" y="250" width="300" height="180" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="21" edge="1" parent="1" source="2" target="20">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

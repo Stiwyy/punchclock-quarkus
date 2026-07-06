@@ -1,0 +1,80 @@
+# =========================
+# Quarkus / Maven
+# =========================
+target/
+.quarkus/
+*.log
+
+# Maven Wrapper (keep the wrapper, ignore downloaded binaries)
+.mvn/wrapper/maven-wrapper.jar
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# =========================
+# Eclipse (optional)
+# =========================
+.project
+.classpath
+.settings/
+.factorypath
+
+# =========================
+# VS Code (optional)
+# =========================
+.vscode/
+
+# =========================
+# NetBeans (optional)
+# =========================
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.swp
+*.swo
+*~
+
+# =========================
+# Java
+# =========================
+*.class
+
+# =========================
+# Generated archives
+# =========================
+*.jar
+*.war
+*.ear
